@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" rx="20" fill="#F1F5F9"/>
+  <!-- Enterprise 24-Port PoE+ Switch Chassis -->
+  <rect x="64" y="128" width="512" height="106" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="3"/>
+  <rect x="78" y="140" width="484" height="82" rx="6" fill="#1E293B"/>
+  <!-- Rack Ears -->
+  <rect x="46" y="138" width="22" height="86" rx="4" fill="#334155"/>
+  <circle cx="57" cy="155" r="4" fill="#94A3B8"/>
+  <circle cx="57" cy="207" r="4" fill="#94A3B8"/>
+  <rect x="572" y="138" width="22" height="86" rx="4" fill="#334155"/>
+  <circle cx="583" cy="155" r="4" fill="#94A3B8"/>
+  <circle cx="583" cy="207" r="4" fill="#94A3B8"/>
+  <!-- Status Panel & Brand Strip -->
+  <rect x="92" y="152" width="70" height="58" rx="4" fill="#0B132B"/>
+  <circle cx="106" cy="166" r="4" fill="#22D3EE"/>
+  <circle cx="120" cy="166" r="4" fill="#10B981"/>
+  <circle cx="106" cy="182" r="4" fill="#10B981"/>
+  <circle cx="120" cy="182" r="4" fill="#38BDF8"/>
+  <rect x="102" y="196" r="2" width="46" height="4" rx="2" fill="#00B4D8"/>
+  <!-- RJ45 PoE+ Port Blocks (2x12) -->
+  <g fill="#0B132B" stroke="#475569" stroke-width="1.5">
+    <rect x="178" y="154" width="20" height="22" rx="2"/>
+    <rect x="203" y="154" width="20" height="22" rx="2"/>
+    <rect x="228" y="154" width="20" height="22" rx="2"/>
+    <rect x="253" y="154" width="20" height="22" rx="2"/>
+    <rect x="278" y="154" width="20" height="22" rx="2"/>
+    <rect x="303" y="154" width="20" height="22" rx="2"/>
+    <rect x="328" y="154" width="20" height="22" rx="2"/>
+    <rect x="353" y="154" width="20" height="22" rx="2"/>
+    <rect x="378" y="154" width="20" height="22" rx="2"/>
+    <rect x="403" y="154" width="20" height="22" rx="2"/>
+    <rect x="178" y="184" width="20" height="22" rx="2"/>
+    <rect x="203" y="184" width="20" height="22" rx="2"/>
+    <rect x="228" y="184" width="20" height="22" rx="2"/>
+    <rect x="253" y="184" width="20" height="22" rx="2"/>
+    <rect x="278" y="184" width="20" height="22" rx="2"/>
+    <rect x="303" y="184" width="20" height="22" rx="2"/>
+    <rect x="328" y="184" width="20" height="22" rx="2"/>
+    <rect x="353" y="184" width="20" height="22" rx="2"/>
+    <rect x="378" y="184" width="20" height="22" rx="2"/>
+    <rect x="403" y="184" width="20" height="22" rx="2"/>
+  </g>
+  <!-- PoE Activity LEDs -->
+  <g fill="#22D3EE">
+    <circle cx="188" cy="150" r="2"/><circle cx="213" cy="150" r="2"/>
+    <circle cx="238" cy="150" r="2"/><circle cx="263" cy="150" r="2"/>
+    <circle cx="288" cy="150" r="2"/><circle cx="313" cy="150" r="2"/>
+  </g>
+  <!-- 4 x 10G SFP+ Fiber Uplinks -->
+  <g fill="#020617" stroke="#00B4D8" stroke-width="2">
+    <rect x="442" y="154" width="24" height="22" rx="3"/>
+    <rect x="472" y="154" width="24" height="22" rx="3"/>
+    <rect x="442" y="184" width="24" height="22" rx="3"/>
+    <rect x="472" y="184" width="24" height="22" rx="3"/>
+  </g>
+  <!-- Anodized 280kg Electromagnetic Lock & Touchless Exit Switch -->
+  <rect x="116" y="278" width="244" height="62" rx="8" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+  <rect x="128" y="290" width="180" height="38" rx="4" fill="#1E293B"/>
+  <circle cx="332" cy="309" r="7" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Contactless IR Exit Button -->
+  <rect x="408" y="264" width="104" height="104" rx="12" fill="#E2E8F0" stroke="#64748B" stroke-width="2.5"/>
+  <circle cx="460" cy="316" r="30" fill="#0B132B" stroke="#00B4D8" stroke-width="4"/>
+  <path d="M448 316h24M460 304v24" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>
+</svg>

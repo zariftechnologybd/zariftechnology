@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Products Catalog — CCTV, Biometrics, Barriers, Vita Inspection, LED &amp; AV | Zarif Technology</title>
+  <meta
+    name="description"
+    content="Browse all 7 product categories: CCTV cameras, biometric access control, flap/tripod/swing barriers, Vita X-ray & metal inspection, fire safety, LED displays, and conference systems."
+  />
+
+  <!-- START: HEAD_ASSETS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- END: HEAD_ASSETS -->
+</head>
+<body data-page="products" data-header-variant="sticky">
+
+  <!-- Shared Topbar & Navbar Slot -->
+  <div id="zt-site-header"></div>
+
+  <main>
+    <!-- Catalog Page Header Banner -->
+    <section class="bg-arch-dark text-white py-5 border-bottom border-white border-opacity-10">
+      <div class="container py-3">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-3 small">
+            <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+            <li class="breadcrumb-item active text-zt-accent fw-semibold" aria-current="page">Products Catalog</li>
+          </ol>
+        </nav>
+
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <span class="zt-eyebrow zt-eyebrow-light mb-2">7-Category Hardware &amp; AV Portfolio</span>
+            <h1 class="display-5 fw-bold text-white mt-2 mb-3">Enterprise Security, LED &amp; Screening Catalog</h1>
+            <p class="text-light opacity-75 mb-0 lh-lg" style="max-width:46rem;">
+              Explore genuine CCTV, biometric attendance, flap/tripod/swing barriers, authorized <strong>Vita Inspection Systems</strong>, EN54 fire panels, commercial LED walls, and conference suites.
+            </p>
+          </div>
+          <div class="col-lg-4 text-lg-end d-flex flex-wrap justify-content-lg-end gap-2">
+            <a href="accessories.html" class="btn btn-zt-outline-light px-3 py-2">
+              Accessories <i class="bi bi-plug ms-1 text-zt-accent"></i>
+            </a>
+            <button
+              type="button"
+              data-open-consult
+              data-topic="Bulk Hardware BOQ & Tender Pricing"
+              class="btn btn-zt-primary px-4 py-2"
+            >
+              Request Bulk BOQ <i class="bi bi-file-earmark-text ms-1"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Filter Workspace -->
+    <section class="py-5 bg-arch-light">
+      <div class="container">
+        <!-- Industry Context Banner (Visible when navigated via ?industry=<sector>) -->
+        <div id="catalogIndustryBanner" class="d-none"></div>
+
+        <div class="row g-4">
+          <!-- Left Sidebar (Desktop) -->
+          <aside class="col-lg-3 d-none d-lg-block">
+            <div class="sticky-top" style="top: 96px;">
+              <div class="zt-card p-4 mb-4">
+                <h2 class="h6 text-uppercase fw-bold text-secondary mb-3" style="font-size:0.74rem;letter-spacing:0.12em;">
+                  Product Categories
+                </h2>
+                <div id="catalogCategoryFilters" class="d-grid gap-1"></div>
+              </div>
+
+              <div class="zt-card p-4 mb-4">
+                <label for="catalogBrandFilter" class="form-label h6 text-uppercase fw-bold text-secondary mb-2" style="font-size:0.74rem;letter-spacing:0.12em;">
+                  Filter by Brand / OEM
+                </label>
+                <select id="catalogBrandFilter" class="form-select form-select-sm">
+                  <option value="all">All Brands &amp; OEMs</option>
+                </select>
+              </div>
+
+              <div class="bg-arch-dark text-white rounded-4 p-4 border border-white border-opacity-10">
+                <i class="bi bi-building-check text-zt-accent fs-3"></i>
+                <h3 class="h6 fw-bold text-white mt-3 mb-2">Need Tender Specs or CAD?</h3>
+                <p class="small text-light opacity-75 mb-3">
+                  Our Dhaka engineering desk supplies compliance datasheets and site BOQs within 24 hours.
+                </p>
+                <button
+                  type="button"
+                  data-open-consult
+                  data-topic="Tender Compliance & Technical BOQ"
+                  class="btn btn-zt-primary btn-sm w-100"
+                >
+                  Talk to Sales Engineer
+                </button>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Product Grid Column -->
+          <div class="col-lg-9">
+            <!-- Mobile / Tablet Category Pills -->
+            <div id="catalogMobileCategoryFilters" class="d-flex flex-wrap gap-2 mb-3 d-lg-none"></div>
+
+            <!-- Live Search & Sort Bar -->
+            <div class="zt-card p-3 p-md-4 mb-3">
+              <div class="row g-3 align-items-center">
+                <div class="col-md-7">
+                  <div class="input-group">
+                    <span class="input-group-text bg-light border-end-0 text-secondary">
+                      <i class="bi bi-search"></i>
+                    </span>
+                    <input
+                      id="catalogSearchInput"
+                      type="search"
+                      class="form-control border-start-0"
+                      placeholder="Search models, SKUs, Vita, LED pitch, turnstiles..."
+                      aria-label="Search products"
+                    />
+                    <button
+                      id="catalogClearSearch"
+                      type="button"
+                      class="btn btn-outline-secondary d-none"
+                      aria-label="Clear search"
+                    >
+                      <i class="bi bi-x-lg"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="col-md-5 d-flex align-items-center justify-content-md-end gap-2">
+                  <label for="catalogSortSelect" class="small fw-semibold text-secondary text-nowrap mb-0">Sort:</label>
+                  <select id="catalogSortSelect" class="form-select form-select-sm" style="max-width: 190px;">
+                    <option value="featured">Featured First</option>
+                    <option value="name-asc">Model Name (A–Z)</option>
+                    <option value="brand">Brand / OEM</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 border-top mt-3 pt-3">
+                <h2 id="catalogActiveHeading" class="h6 fw-bold text-zt-navy mb-0">All Security, LED &amp; Automation Products</h2>
+                <span id="catalogResultCount" class="small text-secondary fw-medium">Loading catalog...</span>
+              </div>
+            </div>
+
+            <!-- Dynamic Subcategory Pills Bar -->
+            <div id="catalogSubcategoryFilters" class="d-flex flex-wrap gap-2 mb-4 d-none" role="group" aria-label="Filter by subcategory"></div>
+
+            <!-- Responsive Product Card Grid -->
+            <div id="catalogProductsGrid" class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4"></div>
+
+            <!-- Empty State -->
+            <div id="catalogEmptyState" class="d-none text-center bg-white border rounded-4 p-5 my-4">
+              <i class="bi bi-box-seam fs-1 text-secondary"></i>
+              <h3 class="h5 fw-bold text-zt-navy mt-3">No Matching Products Found</h3>
+              <p class="text-secondary small mb-4">
+                Try clearing your search query or resetting category, subcategory, and industry filters.
+              </p>
+              <button id="catalogResetFiltersBtn" type="button" class="btn btn-zt-primary px-4">
+                Reset All Filters
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer & Overlays -->
+  <div id="zt-site-footer"></div>
+  <div id="zt-shared-overlays"></div>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+  <script src="assets/js/data-site.js"></script>
+  <script src="assets/js/data-vendors.js"></script>
+  <script src="assets/js/data-products.js"></script>
+  <script src="assets/js/data-accessories.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

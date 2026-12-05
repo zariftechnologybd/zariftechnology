@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="55%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <radialGradient id="spotGrad" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="suitGrad" x1="240" y1="320" x2="240" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="240" y1="130" x2="240" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2C4A8" />
+      <stop offset="100%" stop-color="#C9A283" />
+    </linearGradient>
+    <linearGradient id="hairGrad" x1="240" y1="100" x2="240" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Architectural Backdrop -->
+  <rect width="480" height="560" fill="url(#bgGrad)" />
+  <rect width="480" height="560" fill="url(#spotGrad)" />
+
+  <!-- Subtle Architectural Grid Lines -->
+  <g stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="560" />
+    <line x1="160" y1="0" x2="160" y2="560" />
+    <line x1="240" y1="0" x2="240" y2="560" />
+    <line x1="320" y1="0" x2="320" y2="560" />
+    <line x1="400" y1="0" x2="400" y2="560" />
+    <line x1="0" y1="112" x2="480" y2="112" />
+    <line x1="0" y1="224" x2="480" y2="224" />
+    <line x1="0" y1="336" x2="480" y2="336" />
+    <line x1="0" y1="448" x2="480" y2="448" />
+  </g>
+
+  <!-- Subtle Geometric Halo Ring -->
+  <circle cx="240" cy="215" r="145" stroke="#2563EB" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 6" />
+  <circle cx="240" cy="215" r="115" stroke="#06B6D4" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Executive Shoulders & Tailored Blazer -->
+  <path d="M72 560 C78 440, 128 368, 198 348 L240 364 L282 348 C352 368, 402 440, 408 560 Z" fill="url(#suitGrad)" />
+  <!-- Crisp White Shirt Collar V -->
+  <path d="M196 346 L240 442 L284 346 L262 332 L240 356 L218 332 Z" fill="#F8FAFC" />
+  <!-- Electric Cobalt Executive Tie -->
+  <path d="M231 356 L249 356 L253 418 L240 444 L227 418 Z" fill="#2563EB" />
+  <path d="M229 350 L251 350 L247 362 L233 362 Z" fill="#1D4ED8" />
+  <!-- Blazer Lapels -->
+  <path d="M196 346 L168 386 L192 406 L176 426 L236 560 L240 560 L240 442 Z" fill="#0F172A" opacity="0.72" />
+  <path d="M284 346 L312 386 L288 406 L304 426 L244 560 L240 560 L240 442 Z" fill="#0F172A" opacity="0.72" />
+  <!-- Subtle Lapel Pin -->
+  <circle cx="294" cy="404" r="3.5" fill="#F59E0B" />
+
+  <!-- Neck -->
+  <path d="M214 278 L214 344 C214 358, 266 358, 266 344 L266 278 Z" fill="#C29979" />
+  <!-- Head Silhouette -->
+  <path d="M178 198 C178 142, 302 142, 302 198 C302 258, 274 298, 240 298 C206 298, 178 258, 178 198 Z" fill="url(#skinGrad)" />
+  <!-- Ears -->
+  <ellipse cx="176" cy="212" rx="8" ry="16" fill="#C9A283" />
+  <ellipse cx="304" cy="212" rx="8" ry="16" fill="#C9A283" />
+
+  <!-- Modern Executive Hair -->
+  <path d="M174 198 C170 144, 200 112, 244 112 C288 112, 310 146, 305 198 C301 172, 286 154, 250 152 C214 150, 184 166, 174 198 Z" fill="url(#hairGrad)" />
+
+  <!-- Minimalist Architectural Glasses -->
+  <g stroke="#0F172A" stroke-width="2.5" fill="rgba(255,255,255,0.06)">
+    <rect x="192" y="194" width="38" height="24" rx="5" />
+    <rect x="250" y="194" width="38" height="24" rx="5" />
+    <line x1="230" y1="204" x2="250" y2="204" />
+    <line x1="178" y1="202" x2="192" y2="202" />
+    <line x1="288" y1="202" x2="302" y2="202" />
+  </g>
+
+  <!-- Subtle Confident Expression -->
+  <path d="M224 252 Q240 260 256 252" stroke="#8C6247" stroke-width="2.4" stroke-linecap="round" fill="none" />
+
+  <!-- Bottom Edge Architectural Vignette -->
+  <rect x="0" y="490" width="480" height="70" fill="url(#bgGrad)" opacity="0.55" />
+</svg>

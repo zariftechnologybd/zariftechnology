@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F8FAFC" />
+  <ellipse cx="320" cy="412" rx="195" ry="20" fill="#0B132B" opacity="0.12" />
+
+  <!-- Addressable Fire Control Panel Enclosure -->
+  <rect x="170" y="72" width="300" height="320" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2.5" />
+  <rect x="184" y="86" width="272" height="292" rx="10" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1.5" />
+
+  <!-- Top Dark Navy Control Header -->
+  <rect x="184" y="86" width="272" height="52" rx="10" fill="#0B132B" />
+  <rect x="184" y="122" width="272" height="16" fill="#0B132B" />
+  <rect x="202" y="106" width="90" height="10" rx="5" fill="#00B4D8" />
+  <circle cx="426" cy="111" r="6" fill="#22C55E" />
+  <circle cx="406" cy="111" r="6" fill="#EF4444" />
+
+  <!-- Backlit LCD Status Display -->
+  <rect x="204" y="156" width="232" height="86" rx="8" fill="#0F172A" stroke="#334155" stroke-width="2" />
+  <rect x="218" y="170" width="128" height="10" rx="3" fill="#00B4D8" opacity="0.85" />
+  <rect x="218" y="190" width="184" height="7" rx="3" fill="#94A3B8" opacity="0.55" />
+  <rect x="218" y="205" width="152" height="7" rx="3" fill="#94A3B8" opacity="0.4" />
+  <rect x="218" y="220" width="90" height="7" rx="3" fill="#22C55E" opacity="0.8" />
+
+  <!-- Zone Status LEDs & Keypad -->
+  <g>
+    <rect x="204" y="260" width="110" height="96" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <circle cx="222" cy="280" r="5" fill="#22C55E" />
+    <rect x="236" y="276" width="60" height="7" rx="3" fill="#64748B" />
+    <circle cx="222" cy="302" r="5" fill="#22C55E" />
+    <rect x="236" y="298" width="54" height="7" rx="3" fill="#64748B" />
+    <circle cx="222" cy="324" r="5" fill="#F59E0B" />
+    <rect x="236" y="320" width="64" height="7" rx="3" fill="#64748B" />
+    <circle cx="222" cy="342" r="5" fill="#00B4D8" />
+    <rect x="236" y="338" width="48" height="7" rx="3" fill="#64748B" />
+  </g>
+
+  <!-- Tactile Control Buttons -->
+  <g>
+    <rect x="328" y="260" width="108" height="96" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+    <rect x="342" y="274" width="34" height="22" rx="4" fill="#EF4444" />
+    <rect x="386" y="274" width="34" height="22" rx="4" fill="#0B132B" />
+    <rect x="342" y="304" width="34" height="18" rx="4" fill="#E2E8F0" />
+    <rect x="386" y="304" width="34" height="18" rx="4" fill="#E2E8F0" />
+    <rect x="342" y="328" width="78" height="16" rx="4" fill="#00B4D8" />
+  </g>
+
+  <!-- Paired Optical Smoke Sensor Unit Beside Panel -->
+  <g transform="translate(495, 292)">
+    <ellipse cx="42" cy="86" rx="44" ry="12" fill="#0B132B" opacity="0.14" />
+    <path d="M8 58 C8 28, 76 28, 76 58 L82 76 C82 84, 2 84, 2 76 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+    <rect x="18" y="42" width="48" height="10" rx="5" fill="#0F172A" />
+    <circle cx="42" cy="32" r="4" fill="#EF4444" />
+  </g>
+</svg>

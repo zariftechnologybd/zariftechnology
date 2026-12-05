@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F8FAFC" />
+  <!-- Floor Contact Shadow -->
+  <ellipse cx="320" cy="405" rx="220" ry="22" fill="#0B132B" opacity="0.12" />
+
+  <!-- Left Conveyor Roller Extension -->
+  <rect x="70" y="290" width="95" height="18" rx="4" fill="#334155" />
+  <rect x="85" y="308" width="10" height="82" rx="3" fill="#64748B" />
+  <rect x="135" y="308" width="10" height="82" rx="3" fill="#64748B" />
+  <rect x="65" y="282" width="105" height="8" rx="3" fill="#0B132B" />
+
+  <!-- Right Conveyor Roller Extension -->
+  <rect x="475" y="290" width="95" height="18" rx="4" fill="#334155" />
+  <rect x="495" y="308" width="10" height="82" rx="3" fill="#64748B" />
+  <rect x="545" y="308" width="10" height="82" rx="3" fill="#64748B" />
+  <rect x="470" y="282" width="105" height="8" rx="3" fill="#0B132B" />
+
+  <!-- Main X-Ray Tunnel Chassis -->
+  <rect x="160" y="135" width="320" height="255" rx="14" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="2" />
+  <rect x="160" y="135" width="320" height="38" rx="14" fill="#0B132B" />
+  <rect x="160" y="158" width="320" height="15" fill="#0B132B" />
+
+  <!-- Cyan Accent Status Strip -->
+  <rect x="180" y="149" width="70" height="5" rx="2.5" fill="#00B4D8" />
+  <circle cx="448" cy="152" r="5" fill="#22C55E" />
+  <circle cx="430" cy="152" r="5" fill="#F59E0B" />
+
+  <!-- Inspection Tunnel Opening + Lead Curtains -->
+  <rect x="200" y="190" width="240" height="135" rx="8" fill="#0F172A" />
+  <g fill="#1E293B" stroke="#334155" stroke-width="1">
+    <rect x="206" y="194" width="22" height="126" rx="2" />
+    <rect x="232" y="194" width="22" height="126" rx="2" />
+    <rect x="258" y="194" width="22" height="126" rx="2" />
+    <rect x="284" y="194" width="22" height="126" rx="2" />
+    <rect x="310" y="194" width="22" height="126" rx="2" />
+    <rect x="336" y="194" width="22" height="126" rx="2" />
+    <rect x="362" y="194" width="22" height="126" rx="2" />
+    <rect x="388" y="194" width="22" height="126" rx="2" />
+    <rect x="414" y="194" width="20" height="126" rx="2" />
+  </g>
+
+  <!-- Lower Service Panels & Caster Feet -->
+  <rect x="185" y="340" width="130" height="36" rx="5" fill="#CBD5E1" />
+  <rect x="325" y="340" width="130" height="36" rx="5" fill="#CBD5E1" />
+  <rect x="176" y="390" width="26" height="12" rx="4" fill="#0B132B" />
+  <rect x="438" y="390" width="26" height="12" rx="4" fill="#0B132B" />
+
+  <!-- Top Mounted Dual Operator Display Preview -->
+  <rect x="262" y="68" width="116" height="62" rx="7" fill="#0B132B" stroke="#334155" stroke-width="2" />
+  <rect x="270" y="76" width="100" height="44" rx="4" fill="#0F172A" />
+  <!-- Simulated Dual-Energy X-Ray Scan Outline -->
+  <rect x="284" y="84" width="38" height="26" rx="4" fill="#00B4D8" opacity="0.28" stroke="#00B4D8" stroke-width="1.5" />
+  <rect x="328" y="88" width="28" height="20" rx="3" fill="#F59E0B" opacity="0.32" stroke="#F59E0B" stroke-width="1.5" />
+  <rect x="312" y="130" width="16" height="8" fill="#475569" />
+</svg>
